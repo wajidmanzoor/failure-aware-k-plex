@@ -1,0 +1,124 @@
+7560 rows, 1080 jobs, output disagreements: 0
+
+== k=2 q=3 threads=1  (120 graphs) ==
+policy             nodes  vs none  dead nodes
+none          11,340,078    0.00%   5,209,445
+own_out       10,850,870    4.31%   4,720,237
+own_fail      11,205,021    1.19%   5,074,388
+own_both      10,822,455    4.56%   4,691,822
+shared_out    10,712,045    5.54%   4,581,412
+shared_fail   11,198,340    1.25%   5,067,707
+shared_both   10,712,045    5.54%   4,581,412
+failures on top of shared outputs: 0.000% fewer nodes (0 nodes)
+failures on top of own outputs:    0.262% fewer nodes (28,415 nodes)
+failure-only prunes (shared_both): 0
+
+== k=2 q=3 threads=16  (120 graphs) ==
+policy             nodes  vs none  dead nodes
+none          11,340,078    0.00%   5,209,445
+own_out       10,850,870    4.31%   4,720,237
+own_fail      11,205,021    1.19%   5,074,388
+own_both      10,822,455    4.56%   4,691,822
+shared_out    10,732,263    5.36%   4,601,630
+shared_fail   11,199,368    1.24%   5,068,735
+shared_both   10,730,605    5.37%   4,599,972
+failures on top of shared outputs: 0.015% fewer nodes (1,658 nodes)
+failures on top of own outputs:    0.262% fewer nodes (28,415 nodes)
+parallel loss of shared outputs vs 1 thread: 20,218 nodes; recovered by failures: 1,658 (8.2%)
+failure-only prunes (shared_both): 4,432  same task 4,250 / other task 182  nodes saved 6,236 (1.41 per prune)  leaf-only 72%
+
+== k=2 q=3 threads=all  (120 graphs) ==
+policy             nodes  vs none  dead nodes
+none          11,340,078    0.00%   5,209,445
+own_out       10,850,870    4.31%   4,720,237
+own_fail      11,205,021    1.19%   5,074,388
+own_both      10,822,455    4.56%   4,691,822
+shared_out    10,785,562    4.89%   4,654,929
+shared_fail   11,202,225    1.22%   5,071,592
+shared_both   10,780,450    4.93%   4,649,817
+failures on top of shared outputs: 0.047% fewer nodes (5,112 nodes)
+failures on top of own outputs:    0.262% fewer nodes (28,415 nodes)
+parallel loss of shared outputs vs 1 thread: 73,517 nodes; recovered by failures: 5,112 (7.0%)
+failure-only prunes (shared_both): 15,573  same task 14,571 / other task 1,002  nodes saved 20,907 (1.34 per prune)  leaf-only 76%
+
+== k=2 q=4 threads=1  (120 graphs) ==
+policy             nodes  vs none  dead nodes
+none          10,095,467    0.00%   8,101,882
+own_out        9,743,997    3.48%   7,750,412
+own_fail       9,980,543    1.14%   7,986,958
+own_both       9,719,011    3.73%   7,725,426
+shared_out     9,669,841    4.22%   7,676,256
+shared_fail    9,974,859    1.19%   7,981,274
+shared_both    9,669,841    4.22%   7,676,256
+failures on top of shared outputs: 0.000% fewer nodes (0 nodes)
+failures on top of own outputs:    0.256% fewer nodes (24,986 nodes)
+failure-only prunes (shared_both): 0
+
+== k=2 q=4 threads=16  (120 graphs) ==
+policy             nodes  vs none  dead nodes
+none          10,095,467    0.00%   8,101,882
+own_out        9,743,997    3.48%   7,750,412
+own_fail       9,980,543    1.14%   7,986,958
+own_both       9,719,011    3.73%   7,725,426
+shared_out     9,686,504    4.05%   7,692,919
+shared_fail    9,975,847    1.18%   7,982,262
+shared_both    9,684,725    4.07%   7,691,140
+failures on top of shared outputs: 0.018% fewer nodes (1,779 nodes)
+failures on top of own outputs:    0.256% fewer nodes (24,986 nodes)
+parallel loss of shared outputs vs 1 thread: 16,663 nodes; recovered by failures: 1,779 (10.7%)
+failure-only prunes (shared_both): 3,535  same task 3,410 / other task 125  nodes saved 5,349 (1.51 per prune)  leaf-only 65%
+
+== k=2 q=4 threads=all  (120 graphs) ==
+policy             nodes  vs none  dead nodes
+none          10,095,467    0.00%   8,101,882
+own_out        9,743,997    3.48%   7,750,412
+own_fail       9,980,543    1.14%   7,986,958
+own_both       9,719,011    3.73%   7,725,426
+shared_out     9,707,226    3.85%   7,713,641
+shared_fail    9,978,226    1.16%   7,984,641
+shared_both    9,702,518    3.89%   7,708,933
+failures on top of shared outputs: 0.048% fewer nodes (4,708 nodes)
+failures on top of own outputs:    0.256% fewer nodes (24,986 nodes)
+parallel loss of shared outputs vs 1 thread: 37,385 nodes; recovered by failures: 4,708 (12.6%)
+failure-only prunes (shared_both): 11,435  same task 10,843 / other task 592  nodes saved 16,350 (1.43 per prune)  leaf-only 70%
+
+== k=3 q=5 threads=1  (109 graphs) ==
+policy             nodes  vs none  dead nodes
+none         138,783,014    0.00% 118,738,573
+own_out      136,623,895    1.56% 116,579,454
+own_fail     138,100,363    0.49% 118,055,922
+own_both     136,550,392    1.61% 116,505,951
+shared_out   136,410,191    1.71% 116,365,750
+shared_fail  138,087,806    0.50% 118,043,365
+shared_both  136,410,191    1.71% 116,365,750
+failures on top of shared outputs: 0.000% fewer nodes (0 nodes)
+failures on top of own outputs:    0.054% fewer nodes (73,503 nodes)
+failure-only prunes (shared_both): 0
+
+== k=3 q=5 threads=16  (109 graphs) ==
+policy             nodes  vs none  dead nodes
+none         138,783,014    0.00% 118,738,573
+own_out      136,623,895    1.56% 116,579,454
+own_fail     138,100,363    0.49% 118,055,922
+own_both     136,550,392    1.61% 116,505,951
+shared_out   136,448,331    1.68% 116,403,890
+shared_fail  138,089,095    0.50% 118,044,654
+shared_both  136,440,652    1.69% 116,396,211
+failures on top of shared outputs: 0.006% fewer nodes (7,679 nodes)
+failures on top of own outputs:    0.054% fewer nodes (73,503 nodes)
+parallel loss of shared outputs vs 1 thread: 38,140 nodes; recovered by failures: 7,679 (20.1%)
+failure-only prunes (shared_both): 17,431  same task 17,111 / other task 320  nodes saved 25,494 (1.46 per prune)  leaf-only 68%
+
+== k=3 q=5 threads=all  (109 graphs) ==
+policy             nodes  vs none  dead nodes
+none         138,783,014    0.00% 118,738,573
+own_out      136,623,895    1.56% 116,579,454
+own_fail     138,100,363    0.49% 118,055,922
+own_both     136,550,392    1.61% 116,505,951
+shared_out   136,518,261    1.63% 116,473,820
+shared_fail  138,094,524    0.50% 118,050,083
+shared_both  136,492,461    1.65% 116,448,020
+failures on top of shared outputs: 0.019% fewer nodes (25,800 nodes)
+failures on top of own outputs:    0.054% fewer nodes (73,503 nodes)
+parallel loss of shared outputs vs 1 thread: 108,070 nodes; recovered by failures: 25,800 (23.9%)
+failure-only prunes (shared_both): 55,474  same task 53,859 / other task 1,615  nodes saved 82,180 (1.48 per prune)  leaf-only 67%
